@@ -261,7 +261,32 @@
     });
   }
 
-  // --- 6. MONGODB CONTACT FORM INTEGRATION ---
+  // --- 6. ACHIEVEMENTS SCROLL REVEAL ---
+  const achievementsGrid = document.querySelector('.achievements-grid');
+  const achievementCards = achievementsGrid ? Array.from(achievementsGrid.querySelectorAll('.ach-card')) : [];
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (achievementsGrid && achievementCards.length && !prefersReducedMotion && 'IntersectionObserver' in window) {
+    achievementsGrid.classList.add('reveal-ready');
+
+    const achievementObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+
+          achievementCards.forEach((card, index) => {
+            window.setTimeout(() => card.classList.add('is-visible'), index * 90);
+          });
+          achievementObserver.disconnect();
+        });
+      },
+      { threshold: 0.15, rootMargin: '0px 0px -60px 0px' }
+    );
+
+    achievementObserver.observe(achievementsGrid);
+  }
+
+  // --- 7. MONGODB CONTACT FORM INTEGRATION ---
   async function checkMongoHealth() {
     try {
       const res = await fetch('http://localhost:5000/api/health', { method: 'GET' });
