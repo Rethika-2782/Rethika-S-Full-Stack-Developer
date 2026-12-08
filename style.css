@@ -2107,6 +2107,16 @@ body.mode-night .ach-btn:focus-visible {
   }
 }
 
+/* --- SIX HONOURS: PAIR THE FINAL ROW ---
+   The five-card band rule needs exactly five cards, so with six honours the
+   last two share a balanced two-up row on the four-column desktop grid. */
+@media (min-width: 1025px) {
+  .achievements-grid > .ach-card:nth-last-child(2):nth-child(5),
+  .achievements-grid > .ach-card:last-child:nth-child(6) {
+    grid-column: span 2;
+  }
+}
+
 /* --- SCROLL REVEAL (progressive enhancement, honours reduced motion) --- */
 .achievements-grid.reveal-ready .ach-card {
   opacity: 0;
