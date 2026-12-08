@@ -187,7 +187,7 @@
     {
       keywords: ['cgpa', 'rank', 'education', 'college', 'grades', 'marks', 'academic'],
       response:
-        "Rethika studies at Jerusalem College of Engineering, Chennai, maintaining an outstanding 9.47 CGPA. She secured 1st in Semester 1 (9.68 GPA), 2nd in Semester 2 (9.24 GPA), and 1st in Semester 3 (9.50 GPA). In school, she scored 91.3% in HSC and 95.8% in SSLC."
+        "Rethika studies at Jerusalem College of Engineering, Chennai, maintaining an outstanding 9.47 CGPA. She secured 1st in Semester 1 (9.68 GPA), 2nd in Semester 2 (9.24 GPA), 1st in Semester 3 (9.50 GPA), and a 9.6 GPA in Semester 4. In school, she scored 91.3% in HSC and 95.8% in SSLC."
     },
     {
       keywords: ['certificates', 'diploma', 'csc', 'infosys'],
