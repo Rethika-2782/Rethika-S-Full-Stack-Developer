@@ -177,7 +177,7 @@
     {
       keywords: ['who', 'about', 'intro', 'yourself', 'rethika'],
       response:
-        "Greetings! I am Rethika's AI Persona. Rethika S is an honors Computer Science and Engineering scholar (CGPA 9.47/10) with multiple #1 academic ranks, specializing in Agentic AI, full-stack systems (React, Next.js, Node.js, Python, Django, FastAPI), and database engineering (MongoDB, MySQL, PostgreSQL)."
+        "Greetings! I am Rethika's AI Persona. Rethika S is an honors Computer Science and Engineering scholar (CGPA 9.51/10) with multiple #1 academic ranks, specializing in Agentic AI, full-stack systems (React, Next.js, Node.js, Python, Django, FastAPI), and database engineering (MongoDB, MySQL, PostgreSQL)."
     },
     {
       keywords: ['skills', 'tech', 'stack', 'languages', 'frameworks'],
@@ -187,7 +187,7 @@
     {
       keywords: ['cgpa', 'rank', 'education', 'college', 'grades', 'marks', 'academic'],
       response:
-        "Rethika studies at Jerusalem College of Engineering, Chennai, maintaining an outstanding 9.47 CGPA. She secured 1st in Semester 1 (9.68 GPA), 2nd in Semester 2 (9.24 GPA), 1st in Semester 3 (9.50 GPA), and a 9.6 GPA in Semester 4. In school, she scored 91.3% in HSC and 95.8% in SSLC."
+        "Rethika studies at Jerusalem College of Engineering, Chennai, maintaining an outstanding 9.51 CGPA. She secured 1st in Semester 1 (9.68 GPA), 2nd in Semester 2 (9.24 GPA), 1st in Semester 3 (9.50 GPA), and a 9.6 GPA in Semester 4. In school, she scored 91.3% in HSC and 95.8% in SSLC."
     },
     {
       keywords: ['certificates', 'diploma', 'csc', 'infosys'],

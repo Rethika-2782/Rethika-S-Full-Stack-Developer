@@ -11,7 +11,7 @@
 
 ## 🌟 Overview
 
-Welcome to the official portfolio experience of **Rethika S** — High Distinction Computer Science & Engineering Scholar (**CGPA: 9.47 / 10.0**) and AI Systems & Full-Stack Software Engineer. 
+Welcome to the official portfolio experience of **Rethika S** — High Distinction Computer Science & Engineering Scholar (**CGPA: 9.51 / 10.0**) and AI Systems & Full-Stack Software Engineer. 
 
 This digital atelier merges **timeless old-money architectural luxury** with **advanced cybernetic artificial intelligence**, featuring an interactive digital twin (**Rethika-AI**), dynamic ambient shaders, a verified accreditation vault, and full **MongoDB contact concierge routing**.
 
@@ -39,7 +39,7 @@ Embedded in the **Persona** module is an interactive neural oracle trained on Re
   * `SolVurai` (DTEC 2026 Hackathon AI Platform)
   * `RouteVerse AI` (SRMIST Hackathon Urban Mobility Platform)
   * `LifeLink` (Decentralized Disaster Mesh Network)
-  * Academic distinctions (1st in Sem 1 with 9.68 GPA, 1st in Sem 3 with 9.50 GPA, 9.6 GPA in Sem 4, 9.47 CGPA)
+  * Academic distinctions (1st in Sem 1 with 9.68 GPA, 1st in Sem 3 with 9.50 GPA, 9.6 GPA in Sem 4, 9.51 CGPA)
   * Direct contact pathways
 
 ---
