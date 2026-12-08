@@ -1746,6 +1746,38 @@ body.mode-night .ach-btn:focus-visible {
   outline-offset: 3px;
 }
 
+/* --- FIFTH CARD: FULL-WIDTH PROGRAMME BAND ---
+   Keeps the four-up desktop row intact and gives the final honour a designed
+   closing line instead of a lone orphan card. Applies only while the grid
+   holds exactly five cards. */
+@media (min-width: 641px) {
+  .achievements-grid > .ach-card:last-child:nth-child(5) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 2.5rem;
+    align-items: center;
+  }
+
+  .achievements-grid > .ach-card:last-child:nth-child(5) > .ach-top,
+  .achievements-grid > .ach-card:last-child:nth-child(5) > .ach-title,
+  .achievements-grid > .ach-card:last-child:nth-child(5) > .ach-org,
+  .achievements-grid > .ach-card:last-child:nth-child(5) > .ach-desc {
+    grid-column: 1;
+  }
+
+  .achievements-grid > .ach-card:last-child:nth-child(5) > .ach-desc {
+    margin-bottom: 0;
+    max-width: 68ch;
+  }
+
+  .achievements-grid > .ach-card:last-child:nth-child(5) > .ach-btn {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    width: 230px;
+  }
+}
+
 /* --- SCROLL REVEAL (progressive enhancement, honours reduced motion) --- */
 .achievements-grid.reveal-ready .ach-card {
   opacity: 0;
