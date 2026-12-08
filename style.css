@@ -1517,6 +1517,42 @@ body.mode-night .project-action-link:hover {
   margin-top: 0.6rem;
 }
 
+/* --- INTERNSHIP PROOF LINK (PDF / OFFER LETTER) --- */
+.timeline-proof {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--accent-gold);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--accent-gold);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: all 0.3s ease;
+}
+
+.timeline-proof:hover,
+.timeline-proof:focus-visible {
+  background: var(--accent-gold);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -12px rgba(197, 160, 89, 0.8);
+}
+
+body.mode-night .timeline-proof:hover,
+body.mode-night .timeline-proof:focus-visible {
+  color: #07090E;
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.4);
+}
+
+.timeline-proof:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
 /* ==========================================================================
    CONTACT SECTION (WITH LIVE MONGODB INTEGRATION)
    ========================================================================== */

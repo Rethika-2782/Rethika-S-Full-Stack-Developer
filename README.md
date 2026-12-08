@@ -40,6 +40,7 @@ Embedded in the **Persona** module is an interactive neural oracle trained on Re
   * `RouteVerse AI` (SRMIST Hackathon Urban Mobility Platform)
   * `LifeLink` (Decentralized Disaster Mesh Network)
   * Academic distinctions (1st in Sem 1 with 9.68 GPA, 1st in Sem 3 with 9.50 GPA, 9.6 GPA in Sem 4, 9.51 CGPA)
+  * Industry internships (Full Stack Web Development at Elite Tech Auto Industries, Software Engineering at ArchIntX)
   * Direct contact pathways
 
 ---

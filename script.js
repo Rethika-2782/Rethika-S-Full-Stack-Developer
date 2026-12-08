@@ -192,7 +192,7 @@
     {
       keywords: ['certificates', 'diploma', 'csc', 'infosys'],
       response:
-        "Rethika holds an Honors Diploma in Full Stack Development (HDFD) from CSC Pvt. Ltd., completed the Infosys Springboard 7.0 Python internship, and holds official certificates in hackathons, paper presentations, and poster presentations."
+        "Rethika holds an Honors Diploma in Full Stack Development (HDFD) from CSC Pvt. Ltd., completed a 30-day Full Stack Web Development internship at Elite Tech Auto Industries (React.js, Node.js, Express.js, MongoDB, REST APIs), completed the Infosys Springboard 7.0 Python internship, and has secured a 30-day Software Engineering internship offer from ArchIntX. She also holds official certificates in hackathons, paper presentations, and poster presentations."
     },
     {
       keywords: ['contact', 'hire', 'email', 'phone', 'reach'],
