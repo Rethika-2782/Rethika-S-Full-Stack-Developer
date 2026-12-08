@@ -829,6 +829,299 @@ body.mode-night .chat-send-btn {
 }
 
 /* ==========================================================================
+   PROFESSIONAL HIGHLIGHTS / MY IMPACT (LINKEDIN MILESTONE)
+   ========================================================================== */
+#impact {
+  overflow: hidden;
+}
+
+#impact::before {
+  content: '';
+  position: absolute;
+  top: 24%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1100px, 110%);
+  height: 60%;
+  background: radial-gradient(ellipse at center, var(--accent-gold-subtle) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#impact .container-lux {
+  position: relative;
+  z-index: 1;
+}
+
+/* --- THE MILESTONE CARD --- */
+.impact-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: center;
+  padding: 3rem 3.2rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-lux);
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.9) 0%, rgba(249, 246, 240, 0.62) 100%);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: var(--shadow-lux), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s ease, border-color 0.45s ease;
+}
+
+body.mode-night .impact-card {
+  background: linear-gradient(150deg, rgba(20, 28, 46, 0.8) 0%, rgba(11, 17, 30, 0.55) 100%);
+  box-shadow: var(--shadow-lux), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.impact-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+  opacity: 0.55;
+  transition: opacity 0.45s ease;
+  z-index: 2;
+}
+
+.impact-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-gold);
+  box-shadow: var(--shadow-hover), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.impact-card:hover::before {
+  opacity: 1;
+}
+
+/* Community constellation, kept faint so it never reads as an advert */
+.impact-aura {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 58%;
+  color: var(--accent-gold);
+  opacity: 0.26;
+  pointer-events: none;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 52%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 52%);
+  transition: opacity 0.6s ease, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.mode-night .impact-aura {
+  opacity: 0.3;
+}
+
+.impact-aura svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.impact-card:hover .impact-aura {
+  opacity: 0.4;
+  transform: scale(1.03);
+}
+
+/* --- THE STAT --- */
+.impact-stat {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  padding-right: 2.8rem;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.impact-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 1.1rem;
+}
+
+.impact-eyebrow img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.impact-chip {
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--badge-text);
+  background: var(--badge-bg);
+  border: 1px solid var(--badge-border);
+  border-radius: 100px;
+  padding: 0.12rem 0.55rem;
+}
+
+.impact-number-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.1rem;
+  line-height: 1;
+}
+
+.impact-number {
+  font-family: var(--font-display);
+  font-size: clamp(2.9rem, 5.6vw, 4.4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-deep) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-variant-numeric: tabular-nums;
+}
+
+body.mode-night .impact-number {
+  background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-deep) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.impact-plus {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  font-weight: 700;
+  color: var(--accent-gold);
+  margin-top: 0.3em;
+}
+
+.impact-label {
+  margin-top: 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+/* --- COPY + LINK --- */
+.impact-copy {
+  position: relative;
+  z-index: 1;
+  padding-left: 2.8rem;
+}
+
+.impact-quote {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+  max-width: 46ch;
+  margin-bottom: 1.7rem;
+}
+
+.impact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.78rem 1.35rem;
+  border: 1px solid var(--border-lux);
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.4);
+  transition: all 0.35s ease;
+}
+
+body.mode-night .impact-link {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.impact-link img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.impact-arrow {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+  transition: transform 0.35s ease;
+}
+
+.impact-link:hover,
+.impact-link:focus-visible {
+  background: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -10px rgba(197, 160, 89, 0.65);
+}
+
+body.mode-night .impact-link:hover,
+body.mode-night .impact-link:focus-visible {
+  color: #07090E;
+  box-shadow: 0 0 22px rgba(0, 240, 255, 0.4);
+}
+
+.impact-link:hover .impact-arrow {
+  transform: translate(2px, -2px);
+}
+
+.impact-link:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .impact-card {
+    grid-template-columns: 1fr;
+    padding: 2.4rem 2rem;
+    row-gap: 2rem;
+  }
+  .impact-stat {
+    padding-right: 0;
+    padding-bottom: 1.9rem;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .impact-copy {
+    padding-left: 0;
+  }
+  .impact-aura {
+    width: 82%;
+    opacity: 0.18;
+  }
+}
+
+@media (max-width: 560px) {
+  .impact-card {
+    padding: 2rem 1.4rem;
+  }
+  .impact-quote {
+    font-size: 1rem;
+  }
+  .impact-link {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* ==========================================================================
    SKILLS & MATRIX ARCHITECTURE
    ========================================================================== */
 .skills-masonry {

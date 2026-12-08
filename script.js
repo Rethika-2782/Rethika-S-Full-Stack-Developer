@@ -286,7 +286,43 @@
     achievementObserver.observe(achievementsGrid);
   }
 
-  // --- 7. MONGODB CONTACT FORM INTEGRATION ---
+  // --- 7. LINKEDIN MILESTONE COUNTER (MILESTONE, NOT A LIVE FEED) ---
+  const followerCounter = document.getElementById('linkedin-followers');
+
+  if (followerCounter) {
+    const target = parseInt(followerCounter.dataset.target, 10) || 2000;
+
+    if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+      const counterObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            counterObserver.disconnect();
+
+            followerCounter.textContent = '0';
+
+            const duration = 1500;
+            const startedAt = performance.now();
+
+            const step = (now) => {
+              const progress = Math.min((now - startedAt) / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              followerCounter.textContent = Math.round(target * eased).toLocaleString('en-US');
+
+              if (progress < 1) requestAnimationFrame(step);
+            };
+
+            requestAnimationFrame(step);
+          });
+        },
+        { threshold: 0.45 }
+      );
+
+      counterObserver.observe(followerCounter);
+    }
+  }
+
+  // --- 8. MONGODB CONTACT FORM INTEGRATION ---
   async function checkMongoHealth() {
     try {
       const res = await fetch('http://localhost:5000/api/health', { method: 'GET' });
