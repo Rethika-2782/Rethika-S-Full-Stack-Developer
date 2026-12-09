@@ -2138,6 +2138,69 @@ body.mode-night .ach-card::after {
   z-index: 2;
 }
 
+/* --- SPECIALITY LINE + PROOF THUMBNAIL (ISAMRE card) --- */
+.ach-spec {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text-dim);
+  margin-bottom: 1.4rem;
+  position: relative;
+  z-index: 2;
+}
+
+.ach-spec span {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-gold);
+}
+
+.ach-proof {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto 1.5rem;
+  border: 1px solid var(--border-lux);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bg-secondary);
+  box-shadow: var(--shadow-lux);
+  position: relative;
+  z-index: 2;
+  transition: border-color 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ach-proof img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ach-proof:hover {
+  border-color: var(--accent-gold);
+  transform: translateY(-2px);
+}
+
+body.mode-night .ach-proof {
+  background: rgba(11, 17, 30, 0.8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ach-proof {
+    transition: border-color 0.4s ease;
+  }
+  .ach-proof:hover {
+    transform: none;
+  }
+}
+
 /* --- TOP 400 MEDALLION (noticeable, never louder than its neighbours) --- */
 .ach-highlight {
   display: inline-flex;
