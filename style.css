@@ -2281,13 +2281,6 @@ body.mode-night .ach-btn:focus-visible {
   .achievements-grid > .ach-card:last-child:nth-child(6) {
     grid-column: span 2;
   }
-
-  /* --- SEVEN HONOURS: CLOSE THE FINAL ROW ---
-     Four cards fill row one; the last card widens to two columns so the
-     remaining three cards close the row without an empty slot. */
-  .achievements-grid > .ach-card:last-child:nth-child(7) {
-    grid-column: span 2;
-  }
 }
 
 /* --- SCROLL REVEAL (progressive enhancement, honours reduced motion) --- */
@@ -2313,42 +2306,6 @@ body.mode-night .ach-btn:focus-visible {
   }
 }
 
-/* Seven honours on the two-up grid: the lone final card becomes a closing band */
-@media (min-width: 641px) and (max-width: 1180px) {
-  .achievements-grid > .ach-card:last-child:nth-child(7) {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    column-gap: 2rem;
-    align-items: center;
-  }
-
-  .achievements-grid > .ach-card:last-child:nth-child(7) > .ach-top,
-  .achievements-grid > .ach-card:last-child:nth-child(7) > .ach-highlight,
-  .achievements-grid > .ach-card:last-child:nth-child(7) > .ach-title,
-  .achievements-grid > .ach-card:last-child:nth-child(7) > .ach-org,
-  .achievements-grid > .ach-card:last-child:nth-child(7) > .ach-desc {
-    grid-column: 1;
-  }
-
-  .achievements-grid > .ach-card:last-child:nth-child(7) > .ach-desc {
-    margin-bottom: 0;
-    max-width: 56ch;
-  }
-
-  .achievements-grid > .ach-card:last-child:nth-child(7) > .ach-btn {
-    grid-column: 2;
-    grid-row: 1 / span 5;
-    width: 230px;
-  }
-}
-
-/* The band closes the row only where the grid holds exactly seven cards */
-@media (min-width: 1025px) {
-  .achievements-grid > .ach-card:last-child:nth-child(7) {
-    display: flex;
-  }
-}
 
 @media (max-width: 640px) {
   .achievements-grid {
